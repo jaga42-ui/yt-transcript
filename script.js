@@ -67,7 +67,8 @@ transcriptBtn.addEventListener('click', async () => {
     hasTypedOnce = false;
 
     try {
-        const response = await fetch(`https://yt-transcript.gt.tc/get_transcript.php?video_id=${videoId}`);
+        const response = await fetch(`https://yt-transcript-backend-dct7.onrender.com/get_transcript.php?video_id=${videoId}`);
+;
         const data = await response.json();
 
         if (data.success) {
@@ -93,3 +94,4 @@ function copyTranscript() {
         alert("Transcript copied to clipboard.");
     });
 }
+
